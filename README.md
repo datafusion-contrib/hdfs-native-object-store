@@ -5,7 +5,7 @@ An [object_store](https://docs.rs/object_store/latest/object_store/) implementat
 Each release supports certain minor releases of `object_store`.
 
 |hdfs-native-object-store|object_store|
-|---|---|---|
+|---|---|
 |0.9.x|0.9|
 |0.10.x|0.10|
 |0.11.x|0.10|
