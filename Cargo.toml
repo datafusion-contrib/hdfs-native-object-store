@@ -1,9 +1,8 @@
 [package]
 name = "hdfs-native-object-store"
-version = "0.18.2"
+version = "0.19.0"
 edition = "2024"
 authors = ["Adam Binford <adamq43@gmail.com>"]
-homepage = "https://github.com/datafusion-contrib/hdfs-native-object-store"
 repository = "https://github.com/datafusion-contrib/hdfs-native-object-store"
 keywords = ["hadoop", "hdfs", "object_store"]
 description = "object_store implementation for Native HDFS client"
@@ -15,7 +14,7 @@ async-trait = "0.1"
 bytes = "1"
 chrono = "0.4"
 futures = "0.3"
-hdfs-native = "0.15.1"
+hdfs-native = "0.16.1"
 object_store_013 = { package = "object_store", version = "0.13", optional = true }
 object_store_014 = { package = "object_store", version = "0.14", optional = true }
 thiserror = "2"
@@ -23,7 +22,7 @@ tokio = { version = "1", features = ["rt", "net", "io-util", "macros", "sync", "
 
 [dev-dependencies]
 env_logger = "0.11"
-serial_test = "3"
+serial_test = "4"
 
 [features]
 default = ["object-store-0-14"]
