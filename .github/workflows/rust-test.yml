@@ -84,6 +84,9 @@ jobs:
         with:
           distribution: "temurin"
           java-version: "17"
+          cache: maven
+          # MiniDFS's pom.xml ships with the hdfs-native crate.
+          cache-dependency-path: Cargo.lock
 
       - name: Run tests (object_store ${{ matrix.object_store.version }})
         run: cargo test ${{ matrix.object_store.cargo_flags }}
